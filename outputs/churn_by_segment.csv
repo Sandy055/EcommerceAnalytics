@@ -1,0 +1,4 @@
+segment,total_customers,churned_customers,churn_rate_pct,avg_lifetime_value
+Standard,1670,329,19.7,14053.51
+Premium,1660,321,19.34,13935.66
+Budget,1670,288,17.25,14181.4
